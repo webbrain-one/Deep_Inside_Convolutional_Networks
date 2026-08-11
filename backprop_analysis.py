@@ -29,8 +29,8 @@ input_image = input_image
 n_iterations = 10000
 label_index = 281  # Index for cat class
 caffe_data = np.random.random((1,3,227,227))
-caffeLabel = np.zeros((1,1000,1,1))
-caffeLabel[0,label_index,0,0] = 1;
+caffeLabel = np.zeros((1, 1000))
+caffeLabel[0, label_index] = 1
 
 
 # take an array of shape (n, height, width) or (n, height, width, channels)
